@@ -29,4 +29,4 @@ https://insta092.github.io/crud-vendas/
 
 ## Observação
 
-Esse projeto foi feito com foco em aprendizado, então ainda é simples, mas já cobre as operações básicas de um CRUD.
+Esse projeto foi feito com foco em aprendizado, então ainda é simples.
