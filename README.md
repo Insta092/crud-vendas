@@ -1,46 +1,32 @@
 # CRUD de Vendas
 
-Este projeto é um sistema simples de cadastro de vendas desenvolvido com HTML, CSS e JavaScript puro. A ideia principal foi praticar conceitos fundamentais de programação, como manipulação do DOM, estrutura de dados e lógica de aplicação.
+Esse projeto é um CRUD simples de vendas que eu fiz para praticar JavaScript.
 
-## Sobre o projeto
+## O que ele faz
 
-O sistema permite realizar operações básicas de um CRUD (Create, Read, Update e Delete), simulando o funcionamento de um pequeno cadastro de vendas.
-
-O usuário pode inserir informações como:
-- Produto
-- Quantidade
-- Preço
-
-A partir disso, os dados são armazenados em memória e exibidos dinamicamente na tela.
-
-## Funcionalidades
-
-- Cadastro de novas vendas
-- Listagem automática das vendas cadastradas
-- Edição de vendas existentes
-- Exclusão de registros
-- Atualização da interface em tempo real
+- Cadastra vendas
+- Mostra as vendas na tela
+- Permite editar uma venda
+- Permite excluir uma venda
 
 ## Como funciona
 
-Os dados inseridos pelo usuário são capturados através de inputs no HTML e manipulados com JavaScript. Cada venda é representada como um objeto e armazenada dentro de um array, que funciona como um banco de dados em memória.
+Você preenche os campos de produto, quantidade e preço e clica em salvar. A venda aparece na lista logo abaixo.
 
-A interface é atualizada dinamicamente utilizando manipulação do DOM, garantindo que qualquer alteração (criação, edição ou exclusão) seja refletida imediatamente na tela.
+Quando clica em editar, os dados voltam para os mesmos campos que foram usados no cadastro. Ou seja, não cria um formulário novo, você usa o mesmo para alterar as informações. Depois é só salvar que ele atualiza a venda.
 
-Um ponto importante do funcionamento é o processo de edição: ao clicar em "Editar", o sistema não cria novos campos na tela. Em vez disso, ele reutiliza o mesmo formulário utilizado para o cadastro, preenchendo automaticamente os campos com os dados da venda selecionada. Após a alteração, ao salvar, o registro original é atualizado, evitando a criação de duplicidades.
+Também dá pra excluir qualquer item da lista.
 
-## Tecnologias utilizadas
+## Tecnologias usadas
 
 - HTML
 - CSS
 - JavaScript
 
-## Acesso ao projeto
-
-Você pode acessar e testar o sistema pelo link abaixo:
+## Link para testar
 
 https://insta092.github.io/crud-vendas/
 
-## Objetivo
+## Observação
 
-Este projeto foi desenvolvido com foco em aprendizado e prática dos conceitos básicos de desenvolvimento web, sendo um passo importante na construção de aplicações mais completas no futuro.****
+Esse projeto foi feito com foco em aprendizado, então ainda é simples, mas já cobre as operações básicas de um CRUD.
